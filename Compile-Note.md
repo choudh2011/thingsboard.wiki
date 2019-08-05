@@ -1,0 +1,1 @@
+mvn clean package -DskipTests=true -Ddockerfile.skip=true -pl '!ui'
